@@ -1,0 +1,41 @@
+{
+    "cSpell.words": [
+        "axios",
+        "cbnsndwch",
+        "ghl",
+        "highlevel",
+        "HMAC",
+        "oxfmt",
+        "oxlint",
+        "rimraf",
+        "unrs",
+        "vitest"
+    ],
+    "debug.inlineValues": "on",
+    "editor.rulers": [
+        80
+    ],
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+        ".env": ".env.*",
+        ".gitignore": ".gitkeep,.gitattributes",
+        ".oxlintrc.json": ".oxfmtrc.json",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts, ${capture}.http",
+        "*.json": "${capture}.js,${capture}.ts",
+        "*.ts": "${capture}.js,${capture}.spec.ts,${capture}.spec-d.ts,${capture}.spec.tsx,${capture}.spec-d.tsx,${capture}.options.ts,${capture}.test.ts,${capture}.test-d.ts,${capture}.test.tsx,${capture}.test-d.tsx,${capture}.stories.ts,${capture}.stories.tsx,${capture}.mdx",
+        "*.tsx": "${capture}.jsx,${capture}.spec.tsx,${capture}.spec-d.tsx,${capture}.test.tsx,${capture}.test-d.tsx,${capture}.stories.tsx,${capture}.stories.ts,${capture}.mdx",
+        "package.json": "package-lock.json,yarn.lock,pnpm-lock.yaml",
+        "tsconfig.json": "tsconfig.*.json,tsconfig.tsbuildinfo"
+    },
+    "files.associations": {
+        ".env": "dotenv",
+        ".env.*": "dotenv"
+    },
+    "files.eol": "\n",
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/.turbo/**": true,
+        "**/node_modules/*/**": true
+    }
+}
